@@ -14,7 +14,7 @@ A collection of coursework, practical experiments, assignments, and learning pro
 
 | Detail | Information |
 |---|---|
-| **Name** | Divyanshu |
+| **Name** | Divyanshu Kumar |
 | **SAP ID** | 590018926 |
 | **Batch** | 05 (Core) |
 | **Semester** | 5th |
