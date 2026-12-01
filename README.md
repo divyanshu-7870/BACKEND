@@ -98,6 +98,7 @@ Refer to the project README for its implementation details and instructions.
 |---|---|---|
 | **Assignment 01 – To-Do App** | Browser-based app demonstrating HTML, CSS, JavaScript and browser storage | [Open project](./Theory/Assignment01_ToDoApp/) · [index.html](./Theory/Assignment01_ToDoApp/index.html) |
 | **Assignment 02 – PostgreSQL JSONB vs MongoDB** | PostgreSQL as SQL + NoSQL: Working with JSONB, GIN indexing, containment queries & MongoDB comparison | [Open Folder](./Theory/Assignment%202/) · [Submission MD](./Theory/Assignment%202/590018926_assignment2.md) · [SQL Script](./Theory/Assignment%202/assignment2.sql) |
+| **PBL Assignment** | Containerized FastAPI Notes API with `Dockerfile`, `docker-compose.yml`, automated route tests (`automationTesting.py`), and GitHub Actions CI/CD to Docker Hub | [PBL Assignment](https://github.com/divyanshu-7870/fastapiDockerImageAction) |
 | **Socket.IO Chat** | Client-server chat application | [Open project](./Theory/SocketIO-Chat/) · [Client page](./Theory/SocketIO-Chat/client/index.html) |
 | **Unit 1 – FastAPI** | FastAPI backend demonstration and templates | [Open project](./Theory/Unit1/FASTAPI/) · [Template](./Theory/Unit1/FASTAPI/templates/index.html) |
 | **Unit 1 – Flask** | Flask environment / backend work | [Open project](./Theory/Unit1/flask_server/) |
