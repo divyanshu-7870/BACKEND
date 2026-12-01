@@ -16,11 +16,13 @@ To develop a dynamic web application using the **Django Framework** implementing
 ## 2. Django Template Language (DTL) Implementation
 
 Django utilizes its own template syntax to dynamically populate HTML pages using variables and control structures:
+{% raw %}
 - `{{ variable }}` for displaying context data and model fields.
 - `{% ... %}` for control tags (template inheritance, loops, conditionals, CSRF tokens, and URL routing).
+{% endraw %}
 
 > **Note on Jekyll / GitHub Pages Compatibility:**  
-> When documenting Django projects on GitHub Pages, Django template expressions can conflict with Jekyll's Liquid engine. All template snippets below are escaped using Liquid's `{% raw %}` and `{% endraw %}` tags to prevent Jekyll build and syntax errors.
+> When documenting Django projects on GitHub Pages, Django template expressions can conflict with Jekyll's Liquid engine. All template snippets below are escaped using Liquid `raw` / `endraw` tags to prevent Jekyll build and syntax errors.
 
 ---
 
@@ -51,7 +53,9 @@ Defines the site skeleton and loads static assets:
 ---
 
 ### B. Task List View (`task_list.html`)
+{% raw %}
 Demonstrates template inheritance, loops, and conditional fallbacks using `{% for ... %}` and `{% empty %}`:
+{% endraw %}
 
 {% raw %}
 ```html
