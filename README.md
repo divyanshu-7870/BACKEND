@@ -141,7 +141,7 @@ Use the `Pipfile` in the relevant project folder to install its dependencies wit
 
 <div align="center">
 
-**Divyanshu** · Backend Development · CSFS3008P
+**Divyanshu Kumar** · Backend Development · CSFS3008P
 
 Submitted to **Prateek Raj**
 

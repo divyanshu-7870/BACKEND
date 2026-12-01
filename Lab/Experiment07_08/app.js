@@ -55,4 +55,4 @@ const greet = (name = "Student") => {
 };
 
 console.log(greet());
-console.log(greet("Divyanshu"));
+console.log(greet("Divyanshu Kumar"));

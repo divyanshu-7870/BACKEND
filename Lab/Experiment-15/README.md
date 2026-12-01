@@ -1,6 +1,6 @@
 # Experiment 15: Django To-Do Application
 
-**Student Name:** Divyanshu  
+**Student Name:** Divyanshu Kumar  
 **SAP ID:** 590018926  
 **Batch:** 05 (Core)  
 **Course:** Backend Development (CSFS3008P)  
