@@ -1,0 +1,6 @@
+services:
+  django-todo:
+    build: .
+    container_name: exp15-django-todo
+    ports:
+      - "8080:8000"

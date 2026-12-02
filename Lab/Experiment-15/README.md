@@ -127,6 +127,9 @@ Demonstrates CSRF token protection and POST form submission in Django:
 
 ```text
 django_todo_app/
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
 ├── manage.py
 ├── db.sqlite3
 ├── todo_project/
@@ -165,3 +168,38 @@ django_todo_app/
    python manage.py runserver
    ```
 4. Open your browser at `http://127.0.0.1:8000/`.
+
+---
+
+## 5. Docker Containerization & Port Mapping
+
+To expose the Django application running inside a Docker container on port **`8000`** to a different port on the host machine (for example, host port **`8080`**), Docker **port mapping** (`-p <HOST_PORT>:<CONTAINER_PORT>`) is used:
+
+```text
+Host Browser (http://localhost:8080)  ──►  Host Port 8080  ──►  Container Port 8000 (Django runserver 0.0.0.0:8000)
+```
+
+### Key Configuration
+- **`Dockerfile`**: Runs `python manage.py migrate --noinput` and binds Django to `0.0.0.0:8000` (`EXPOSE 8000`) so requests forwarded from outside the container are accepted.
+- **`todo_project/settings.py`**: Sets `ALLOWED_HOSTS = ['*']` so requests arriving via mapped host ports work seamlessly.
+- **`docker-compose.yml`**: Maps `"8080:8000"`.
+
+### Commands to Build & Demonstrate Port Mapping
+
+1. Build the Docker image:
+   ```bash
+   cd Lab/Experiment-15/django_todo_app
+   docker build -t exp15-django-todo .
+   ```
+2. Run the container with port mapping (`8080` on host -> `8000` in container):
+   ```bash
+   docker run -d --name exp15-django-todo -p 8080:8000 exp15-django-todo
+   ```
+   *(Or run via Compose: `docker compose up --build -d`)*
+3. Inspect active port mapping:
+   ```bash
+   docker ps
+   docker port exp15-django-todo
+   ```
+   Expected output: `8000/tcp -> 0.0.0.0:8080`
+4. Open the application in your browser at **`http://localhost:8080/`**.
